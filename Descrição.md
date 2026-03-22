@@ -3,6 +3,9 @@ O ArrobaCerto é um sistema de gestão pecuária focado no controle de custos e 
 # 📌 Sobre o Projeto
 O sistema permite o acompanhamento detalhado de um lote, desde a compra até a venda. O foco principal é a conversão alimentar e financeira, garantindo que o produtor saiba exatamente quanto cada quilo de ganho de peso está custando em tempo real.
 
+# 🎯 Impacto esperado!
+Nosso Foco é na digitalização de fazendas pequenas e medias substituindo planilhas e cadernos pelo nosso sistema, gerando estatísticas e melhorando a tomada de decisões com o objetivo final de minimizar custos e maximizar ganhos.
+
 # 👥 Perfis de Usuário
 O sistema foi desenhado para dois fluxos de trabalho distintos:
 
