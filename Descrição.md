@@ -28,7 +28,8 @@ Custo por Lote (Ciclo Completo): Relatório detalhado desde a aquisição até a
  Dashboard Gerencial: Visualização rápida da saúde financeira da criação.
 
 # 🛠️ Tecnologias Utilizadas
-Linguagem: PHP
-Servidor Web: Nginx
-Banco de Dados: MySQL
-Ambiente: Docker
+* Linguagem: ```PHP``` Linguagem de alta performance e aprendizado rápido.<br>
+* Servidor Web: ```Nginx``` Servidor web para hospedagem rápida e segura.<br>
+* Banco de Dados: ```MySQL``` Banco de dados relacional robusto, escolhido por ser de fácil compreensão e conhecido por todos os integrantes do grupo<br>
+* Ambiente: ```Docker``` Utilizado para conteinerizar a aplicação e garantir que o ambiente de desenvolvimento seja idêntico para todos, evitando erros ou incompatibilidades.<br>
+* Framework CSS: ```Tailwind``` framework poderoso com sintaxe de compreensão rápida para auxiliar no desenvolvimento da interface UI/UX.<br>
