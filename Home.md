@@ -1,4 +1,4 @@
-# Bem-vindo!
+#  # Bem-vindo!
 O ArrobaCerto é um sistema de gestão pecuária focado no controle de custos e monitoramento de desempenho de lotes de gado.
 
 ## Saiba mais:
