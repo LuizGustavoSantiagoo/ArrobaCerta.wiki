@@ -10,7 +10,7 @@ Aluno de Sistemas para Internet na UTFPR Guarapuava.
 Mantenedor e criador do projeto ArrobaCerta.
 Aluno de Sistemas para Internet na UTFPR Guarapuava.
 
-# Luiz Gustavo Santiago
+# Luiz Gustavo de Oliveira Santiago
 
 ***
 Mantenedor e criador do projeto ArrobaCerta.
