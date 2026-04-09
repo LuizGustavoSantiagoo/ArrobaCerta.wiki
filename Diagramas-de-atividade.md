@@ -23,7 +23,7 @@ Este diagrama detalha o processo diário de seleção de dieta, registro de insu
 
 Este diagrama mapeia o fluxo de identificação e registro de mortalidade de animais, garantindo a baixa correta no sistema e a atualização do rebanho.
 
-<img width="1023" height="372" alt="registro de baixas" src="https://github.com/user-attachments/assets/8e93d26d-15be-4c98-8781-a6d492b70a73" />
+<img width="1022" height="376" alt="image" src="https://github.com/user-attachments/assets/ab8d437d-e9a5-4598-a8a2-8d971cd2ff6a" />
 
 ### 📝 Detalhamento do Processo
 *Este diagrama representa o fluxo da inserção de dados sobre a morte do gado.*
@@ -38,7 +38,7 @@ Este diagrama mapeia o fluxo de identificação e registro de mortalidade de ani
 
 Este diagrama apresenta como o sistema processa os dados de alimentação e sanidade inseridos no dia a dia para gerar os custos rateados por animal e por lote.
 
-<img width="1017" height="372" alt="Calculo de custo" src="https://github.com/user-attachments/assets/f7b12d22-470a-4403-8ce5-6f9d1007e59e" />
+<img width="1022" height="376" alt="image" src="https://github.com/user-attachments/assets/c8d84b79-1e45-4f27-86bb-ab68f327aba9" />
 
 ### 📝 Detalhamento do Processo
 *Representa o fluxo do cálculo de custo por lote.*
