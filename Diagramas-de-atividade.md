@@ -7,16 +7,16 @@ Este documento descreve os fluxos de atividades do sistema, mapeando as interaç
 ## 1. Controle de Alimentação
 
 Este diagrama detalha o processo diário de seleção de dieta, registro de insumos e atualização do painel de controle.
-
-<img width="1024" height="377" alt="controle de alimetação" src="https://github.com/user-attachments/assets/12ee27c1-17d6-4eee-bee9-4e7fcf2c851f" />
+<img width="993" height="344" alt="Captura de tela de 2026-04-09 01-02-42 (1)" src="https://github.com/user-attachments/assets/ef234027-ca4a-407e-9eaa-ffffc7c03342" />
 
 ### 📝 Detalhamento do Processo
 *Este diagrama representa o fluxo da alimentação do gado, do ponto de vista do gerente, tratador e do sistema.*
 
 **Atores e Responsabilidades:**
-* **Tratador:** *Seleciona o lote, a dieta e a quantidade, insere no sistema que o gado recebeu o trato e, após essa ação, ele dá o trato para o gado.*
-* **Sistema:** *Recebe a informação de que o trato foi dado ao gado e atualiza as informações para o gerente.*
-* **Gerente:** *Visualiza que o trato foi dado.*
+* **Tratador:** *Seleciona o lote para o trato. Seleciona o tipo de dieta. Insere a quantidade de alimento no sistema*
+Após essa ação, o fluxo se divide, e o tratador prossegue para a execução física obrigatória: Coleta a ração no silo e Coloca a ração no cocho.
+* **Sistema:** *Recebe a informação de quantidade e, em paralelo à ação do tratador, realiza o Registro do trato. Em seguida, Atualiza os dados no dashboard.*
+* **Gerente:** *Verifica os registros e resultados do dia no painel atualizado.*
 ---
 
 ## 2. Registro de Baixas
