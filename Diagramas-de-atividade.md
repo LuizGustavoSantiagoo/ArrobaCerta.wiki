@@ -23,7 +23,8 @@ Após essa ação, o fluxo se divide, e o tratador prossegue para a execução f
 
 Este diagrama mapeia o fluxo de identificação e registro de mortalidade de animais, garantindo a baixa correta no sistema e a atualização do rebanho.
 
-<img width="1022" height="376" alt="image" src="https://github.com/user-attachments/assets/ab8d437d-e9a5-4598-a8a2-8d971cd2ff6a" />
+<img width="984" height="364" alt="image" src="https://github.com/user-attachments/assets/7bd17c84-8c81-4e9f-b705-8663dc94f9a1" />
+
 
 ### 📝 Detalhamento do Processo
 *Este diagrama representa o fluxo da inserção de dados sobre a morte do gado.*
@@ -38,7 +39,7 @@ Este diagrama mapeia o fluxo de identificação e registro de mortalidade de ani
 
 Este diagrama apresenta como o sistema processa os dados de alimentação e sanidade inseridos no dia a dia para gerar os custos rateados por animal e por lote.
 
-![WhatsApp Image 2026-04-04 at 15 04 36](https://github.com/user-attachments/assets/4319c1a1-4760-4326-b427-1b84a0b2c985)
+<img width="971" height="364" alt="image" src="https://github.com/user-attachments/assets/07284c80-3bfc-4e8a-a906-f2d56a1ab966" />
 
 
 ### 📝 Detalhamento do Processo
