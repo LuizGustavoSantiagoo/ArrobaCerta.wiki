@@ -2,7 +2,7 @@
 
 Este documento descreve a estrutura do banco de dados do sistema Arrobacerta. O banco foi modelado para controlar informações sobre o gado, usuários do sistema, alimentação, controle sanitário e organização dos animais em grupos, facilitando na criação de cálculos para o gestor dos gados que é o foco do sistema.
 
-<img width="1131" height="788" alt="image" src="https://github.com/user-attachments/assets/0826df13-2bbe-4395-a239-8db269410be0" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/0826df13-2bbe-4395-a239-8db269410be0" />
 
 ## Tipos Personalizados (Enums)
 
