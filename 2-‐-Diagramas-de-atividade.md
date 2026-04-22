@@ -7,7 +7,7 @@ Este documento descreve os fluxos de atividades do sistema, mapeando as interaç
 ## 1. Controle de Alimentação
 
 Este diagrama detalha o processo diário de seleção de dieta, registro de insumos e atualização do painel de controle.
-<img width="993" height="344" alt="Captura de tela de 2026-04-09 01-02-42 (1)" src="https://github.com/user-attachments/assets/ef234027-ca4a-407e-9eaa-ffffc7c03342" />
+<img width="1000" alt="Captura de tela de 2026-04-09 01-02-42 (1)" src="https://github.com/user-attachments/assets/ef234027-ca4a-407e-9eaa-ffffc7c03342" />
 
 ### 📝 Detalhamento do Processo
 *Este diagrama representa o fluxo da alimentação do gado, do ponto de vista do gerente, tratador e do sistema.*
@@ -23,7 +23,7 @@ Após essa ação, o fluxo se divide, e o tratador prossegue para a execução f
 
 Este diagrama mapeia o fluxo de identificação e registro de mortalidade de animais, garantindo a baixa correta no sistema e a atualização do rebanho.
 
-<img width="984" height="364" alt="image" src="https://github.com/user-attachments/assets/7bd17c84-8c81-4e9f-b705-8663dc94f9a1" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/561ef01e-bee4-486a-8ac4-e2fad1147284" />
 
 
 ### 📝 Detalhamento do Processo
@@ -39,7 +39,7 @@ Este diagrama mapeia o fluxo de identificação e registro de mortalidade de ani
 
 Este diagrama apresenta como o sistema processa os dados de alimentação e sanidade inseridos no dia a dia para gerar os custos rateados por animal e por lote.
 
-<img width="971" height="364" alt="image" src="https://github.com/user-attachments/assets/07284c80-3bfc-4e8a-a906-f2d56a1ab966" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/07284c80-3bfc-4e8a-a906-f2d56a1ab966" />
 
 
 ### 📝 Detalhamento do Processo
