@@ -23,16 +23,17 @@ Após essa ação, o fluxo se divide, e o tratador prossegue para a execução f
 
 Este diagrama mapeia o fluxo de identificação e registro de mortalidade de animais, garantindo a baixa correta no sistema e a atualização do rebanho.
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/561ef01e-bee4-486a-8ac4-e2fad1147284" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/8c128cee-ba35-4d7f-8247-9a96a555fecc" />
 
 
 ### 📝 Detalhamento do Processo
 *Este diagrama representa o fluxo da inserção de dados sobre a morte do gado.*
 
 **Atores e Responsabilidades:**
-* **Tratador:** *Identifica a morte e o animal morto, seleciona o lote do animal no sistema e registra a sua morte.*
-* **Sistema:** *Retorna a lista de animais do lote, recebe e registra a morte, e atualiza os dados para o gerente.*
-* **Gerente:** *Recebe os dados de mortalidade do animal e do lote.*
+* **Tratador:** *Identifica a morte e o animal morto, seleciona o animal, confirma o registro de baixa.*
+* **Sistema:** *Solicita a lista de animais, exibe a lista de animais, envia uma requisição de baixa para o banco de dados, atualiza a pagina do gerente a recarregar a pagina.*
+* **Banco de dados:** *Envia a lista de animais, atualiza o status do animal para morto*
+* **Gerente:** *acessa o sistema, Recebe os dados de mortalidade do animal e do lote.*
 ---
 
 ## 3. Estrutura de Cálculo de Custo
