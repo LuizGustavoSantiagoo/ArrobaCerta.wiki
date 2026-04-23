@@ -23,8 +23,7 @@ Após essa ação, o fluxo se divide, e o tratador prossegue para a execução f
 
 Este diagrama mapeia o fluxo de identificação e registro de mortalidade de animais, garantindo a baixa correta no sistema e a atualização do rebanho.
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/8c128cee-ba35-4d7f-8247-9a96a555fecc" />
-
+<img width="1182" height="571" alt="image" src="https://github.com/user-attachments/assets/719144bf-0a5e-4975-8dba-a237a57b03cc" />
 
 ### 📝 Detalhamento do Processo
 *Este diagrama representa o fluxo da inserção de dados sobre a morte do gado.*
