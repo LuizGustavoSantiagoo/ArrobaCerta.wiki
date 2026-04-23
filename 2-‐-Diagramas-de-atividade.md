@@ -7,8 +7,7 @@ Este documento descreve os fluxos de atividades do sistema, mapeando as interaç
 ## 1. Controle de Alimentação
 
 Este diagrama detalha o processo diário de seleção de dieta, registro de insumos e atualização do painel de controle.
-<img width="1066" height="424" alt="WhatsApp Image 2026-04-23 at 00 31 58" src="https://github.com/user-attachments/assets/3ed059df-bcab-4d4b-bc47-3ce6545124a9" />
-
+<img width="1262" height="494" alt="image" src="https://github.com/user-attachments/assets/abf4e272-5cc6-46ca-9c9a-ff0fbb995154" />
 
 ### 📝 Detalhamento do Processo
 *Este diagrama representa o fluxo da alimentação do gado, do ponto de vista do gerente, tratador e do sistema.*
