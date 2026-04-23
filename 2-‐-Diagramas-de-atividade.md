@@ -7,7 +7,8 @@ Este documento descreve os fluxos de atividades do sistema, mapeando as interaç
 ## 1. Controle de Alimentação
 
 Este diagrama detalha o processo diário de seleção de dieta, registro de insumos e atualização do painel de controle.
-<img width="1000" alt="Captura de tela de 2026-04-09 01-02-42 (1)" src="https://github.com/user-attachments/assets/ef234027-ca4a-407e-9eaa-ffffc7c03342" />
+<img width="1066" height="424" alt="WhatsApp Image 2026-04-23 at 00 31 58" src="https://github.com/user-attachments/assets/3ed059df-bcab-4d4b-bc47-3ce6545124a9" />
+
 
 ### 📝 Detalhamento do Processo
 *Este diagrama representa o fluxo da alimentação do gado, do ponto de vista do gerente, tratador e do sistema.*
@@ -38,16 +39,17 @@ Este diagrama mapeia o fluxo de identificação e registro de mortalidade de ani
 
 ## 3. Estrutura de Cálculo de Custo
 
-Este diagrama apresenta como o sistema processa os dados de alimentação e sanidade inseridos no dia a dia para gerar os custos rateados por animal e por lote.
+Este diagrama apresenta como o sistema processa os dados de alimentação e sanidade inseridos no dia a dia para gerar os custos rateados por lote, por animal e por dia.
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/5b8c6de8-d7f4-4cc5-9d40-fcb7df638845" />
+<img width="1230" height="586" alt="image" src="https://github.com/user-attachments/assets/7ba6434d-6e7c-4bd2-86a0-6efc2cbdca6b" />
 
 
 ### 📝 Detalhamento do Processo
-*Representa o fluxo do cálculo de custo por lote.*
+*Representa o fluxo do cálculo de custo.*
 
 **Atores e Responsabilidades:**
 * **Tratador:** *Registra o lote de gado, registra o trato diário e registra periodicamente o controle de sanidade por animal e por lote.*
-* **Sistema:** *Verifica o número de animais por lote, calcula o custo diário de alimentação, divide o custo do controle de sanidade, e soma os custos de alimentação, controle sanitário e os impostos de venda de cada animal.*
+* **Banco de dados:** *Disponibiliza todos os dados necessários para o cálculo de custos.*
+* **Sistema:** *Verifica o número de animais por lote, soma todos os custos do lote e faz a divisão pelo número de animais e pelo número de dias na propriedade.*
 * **Gerente:** *Recebe os dados de custo por animal e por lote, e o valor líquido de cada animal.*
 ---
