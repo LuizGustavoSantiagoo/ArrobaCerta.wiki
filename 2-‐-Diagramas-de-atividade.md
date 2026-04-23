@@ -40,7 +40,7 @@ Este diagrama mapeia o fluxo de identificação e registro de mortalidade de ani
 
 Este diagrama apresenta como o sistema processa os dados de alimentação e sanidade inseridos no dia a dia para gerar os custos rateados por animal e por lote.
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/07284c80-3bfc-4e8a-a906-f2d56a1ab966" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/5b8c6de8-d7f4-4cc5-9d40-fcb7df638845" />
 
 
 ### 📝 Detalhamento do Processo
