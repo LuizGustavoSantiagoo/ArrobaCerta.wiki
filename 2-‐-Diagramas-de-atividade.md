@@ -1,23 +1,30 @@
-# Documentação de Processos: Sistema de Controle Pecuário
-
-Este documento descreve os fluxos de atividades do sistema, mapeando as interações entre os usuários (Tratador e Gerente) e as ações automatizadas do Sistema.
-
----
-
 ## 1. Controle de Alimentação
 
-Este diagrama detalha o processo diário de seleção de dieta, registro de insumos e atualização do painel de controle.
+Este diagrama detalha o processo diário de alimentação dos animais, incluindo a seleção de lotes, definição da quantidade de ração e registro das operações no sistema.
 
-<img width="1233" height="478" alt="Captura de tela 2026-04-30 020041" src="https://github.com/user-attachments/assets/3835c2a7-9eb8-48a7-a77a-bb01928d0df0" />
+
+<img width="1233" height="477" alt="image" src="https://github.com/user-attachments/assets/3fdb9331-66d3-4b41-b156-f26544e1c216" />
+
+
 
 ### 📝 Detalhamento do Processo
-*Este diagrama representa o fluxo da alimentação do gado, do ponto de vista do gerente, tratador e do sistema.*
 
-**Atores e Responsabilidades:**
-* **Tratador:** *Seleciona o lote para o trato. Seleciona o tipo de dieta. Insere a quantidade de alimento no sistema*
-Após essa ação, o fluxo se divide, e o tratador prossegue para a execução física obrigatória: Coleta a ração no silo e Coloca a ração no cocho.
-* **Sistema:** *Recebe a informação de quantidade e, em paralelo à ação do tratador, realiza o Registro do trato. Em seguida, Atualiza os dados no dashboard.*
-* **Gerente:** *Verifica os registros e resultados do dia no painel atualizado.*
+Este diagrama representa o fluxo do processo de alimentação do gado, considerando as interações entre o tratador, o sistema, o banco de dados e o gerente.
+
+### Atores e Responsabilidades:
+
+**Tratador:**  
+Acessa o sistema, solicita a listagem de lotes e seleciona o lote a ser tratado. Em seguida, informa a quantidade de ração a ser utilizada e realiza a execução física do trato, que compreende a coleta da ração no silo e a distribuição no cocho.
+
+**Sistema:**  
+Solicita ao banco de dados as informações dos lotes disponíveis e as apresenta ao tratador. Após a execução do trato, realiza o registro da operação, garantindo a persistência das informações.
+
+**Banco de Dados:**  
+Fornece os dados dos lotes quando solicitado pelo sistema e armazena o registro do trato realizado, assegurando a integridade e rastreabilidade das informações.
+
+**Gerente:**  
+Acessa o dashboard do sistema, que consulta o banco de dados e apresenta as informações atualizadas referentes às atividades realizadas.
+
 ---
 
 ## 2. Registro de Baixas
