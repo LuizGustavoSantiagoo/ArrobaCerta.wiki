@@ -1,7 +1,6 @@
 # Documentação de Processos: Sistema de Controle Pecuário
 
 Este documento descreve os fluxos de atividades do sistema, mapeando as interações entre os usuários (Tratador e Gerente) e as ações automatizadas do Sistema.
-<img width="1233" height="478" alt="Captura de tela 2026-04-30 020041" src="https://github.com/user-attachments/assets/3835c2a7-9eb8-48a7-a77a-bb01928d0df0" />
 
 ---
 
@@ -9,6 +8,7 @@ Este documento descreve os fluxos de atividades do sistema, mapeando as interaç
 
 Este diagrama detalha o processo diário de seleção de dieta, registro de insumos e atualização do painel de controle.
 
+<img width="1233" height="478" alt="Captura de tela 2026-04-30 020041" src="https://github.com/user-attachments/assets/3835c2a7-9eb8-48a7-a77a-bb01928d0df0" />
 
 ### 📝 Detalhamento do Processo
 *Este diagrama representa o fluxo da alimentação do gado, do ponto de vista do gerente, tratador e do sistema.*
