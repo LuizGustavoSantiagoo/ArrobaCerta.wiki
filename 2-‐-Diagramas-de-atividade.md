@@ -1,6 +1,7 @@
 # Documentação de Processos: Sistema de Controle Pecuário
 
 Este documento descreve os fluxos de atividades do sistema, mapeando as interações entre os usuários (Tratador e Gerente) e as ações automatizadas do Sistema.
+<img width="1233" height="478" alt="Captura de tela 2026-04-30 020041" src="https://github.com/user-attachments/assets/3835c2a7-9eb8-48a7-a77a-bb01928d0df0" />
 
 ---
 
