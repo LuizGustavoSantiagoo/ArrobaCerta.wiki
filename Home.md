@@ -15,7 +15,7 @@ O ArrobaCerto é um sistema de gestão pecuária focado no controle de custos e 
 
 4.3. [Relação 1xN](https://github.com/LuizGustavoSantiagoo/ArrobaCerta/wiki/4.3-Imagens-Arquivos-1xN)
 
-4.4. [Relação NxN]()
+4.4. [Relação NxN](https://github.com/LuizGustavoSantiagoo/ArrobaCerta/wiki/4.4-Relacao-NxN)
 
 4.5. [Upload de Imagem]()
 
